@@ -1,4 +1,4 @@
-// Utility functions for repos_glowing-adventure
+// Utility functions for repos_hist_glowing-adventure_20250922
 export function formatDate(date) {
     return new Date(date).toLocaleDateString();
 }
