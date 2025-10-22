@@ -7,3 +7,7 @@ Initial commit.
 Improve code readability
 
 # Fix edge case
+
+## Update
+
+Fix typo in README
