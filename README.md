@@ -11,3 +11,7 @@ Improve code readability
 ## Update
 
 Fix typo in README
+
+## Update
+
+Add error handling
