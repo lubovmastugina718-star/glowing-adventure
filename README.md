@@ -19,3 +19,7 @@ Add error handling
 ## Update
 
 Update tests
+
+## Update
+
+Update dependencies
