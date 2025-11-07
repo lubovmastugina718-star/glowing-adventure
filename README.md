@@ -27,3 +27,7 @@ Update dependencies
 ## Update
 
 Improve performance
+
+## Update
+
+Improve error messages
