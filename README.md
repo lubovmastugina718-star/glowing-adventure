@@ -31,3 +31,7 @@ Improve performance
 ## Update
 
 Improve error messages
+
+## Update
+
+Add configuration options
