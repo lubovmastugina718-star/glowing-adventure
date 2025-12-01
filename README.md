@@ -63,3 +63,5 @@ Add retry logic
 Improve error handling
 
 <!-- Fix bug in validation -->
+
+<!-- Fix typo in README -->
