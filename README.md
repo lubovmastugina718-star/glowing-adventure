@@ -35,3 +35,5 @@ Improve error messages
 ## Update
 
 Add configuration options
+
+# Add logging
