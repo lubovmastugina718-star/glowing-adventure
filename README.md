@@ -37,3 +37,7 @@ Improve error messages
 Add configuration options
 
 # Add logging
+
+## Update
+
+Update error codes
