@@ -41,3 +41,7 @@ Add configuration options
 ## Update
 
 Update error codes
+
+## Update
+
+Add error handling
