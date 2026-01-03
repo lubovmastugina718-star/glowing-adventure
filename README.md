@@ -45,3 +45,7 @@ Update error codes
 ## Update
 
 Add error handling
+
+## Update
+
+Update documentation
