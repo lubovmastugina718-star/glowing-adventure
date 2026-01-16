@@ -49,3 +49,7 @@ Add error handling
 ## Update
 
 Update documentation
+
+## Update
+
+Update API documentation
