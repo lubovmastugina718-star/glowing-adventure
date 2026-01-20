@@ -53,3 +53,7 @@ Update documentation
 ## Update
 
 Update API documentation
+
+## Update
+
+Add retry logic
