@@ -57,3 +57,7 @@ Update API documentation
 ## Update
 
 Add retry logic
+
+## Update
+
+Improve error handling
